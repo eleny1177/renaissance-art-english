@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用五幅文藝復興畫作學英文。閱讀短文、探索單字，再用配對與測驗練習。">
+  <meta name="theme-color" content="#f7f3e9">
+  <title>Art in Words｜文藝復興藝術英語</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./lessons.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到學習內容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#" lang="en">Art in Words<span>.</span></a>
+      <nav aria-label="頁面導覽">
+        <a href="#gallery">作品與單字</a>
+        <a href="#practice">單字配對</a>
+        <a href="#quiz">即時測驗</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero">
+      <p class="kicker" lang="en">THE RENAISSANCE GALLERY</p>
+      <h1 lang="en">Art in <em>Words</em></h1>
+      <p class="hero-copy">從五幅文藝復興畫作出發，學會用英文描述筆觸、色彩與構圖。</p>
+      <a class="start" href="#gallery">開始看畫 <span aria-hidden="true">↓</span></a>
+    </section>
+    <section id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <h2 id="gallery-title">作品與單字</h2>
+        <span lang="en">The Collection</span>
+      </div>
+      <div id="works" class="work-nav" aria-label="選擇畫作"></div>
+      <article id="lesson" class="lesson" aria-labelledby="work-title"></article>
+    </section>
+    <section id="practice" aria-labelledby="practice-title">
+      <div class="section-heading">
+        <h2 id="practice-title">單字配對</h2>
+        <span lang="en">Word Match</span>
+      </div>
+      <p class="instructions">先選一個英文單字，再選對應的中文意思。</p>
+      <div id="match" class="panel"></div>
+    </section>
+    <section id="quiz" aria-labelledby="quiz-title">
+      <div class="section-heading">
+        <h2 id="quiz-title">即時測驗</h2>
+        <span lang="en">Quick Quiz</span>
+      </div>
+      <p class="instructions">每題選一個答案，選完就能看到正誤和解答。</p>
+      <div id="questions" class="panel"></div>
+    </section>
+    <noscript><p>請啟用 JavaScript 以使用作品切換、單字卡和練習。</p></noscript>
+  </main>
+  <footer class="shell footer">
+    <span lang="en">Art in Words</span>
+    <span>作品館藏資料來自英國國家藝廊，圖像取自 Wikimedia Commons。</span>
+  </footer>
+</body>
+</html>
